@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Defs>
   <VEF.AnimalBehaviours.GenericToggleableAnimalDef>
-    <defName>RG_ToggleableExtinctAnimalsCore</defName>
+    <defName>ISA_ToggleableExtinctAnimalsCore</defName>
     <toggleablePawns>
-      <li>RG_Dodo</li>
-      <li>RG_TerrorBird</li>
+      <li>ISA_Dodo</li>
+      <li>ISA_TerrorBird</li>
+      <li>ISA_Doedicurus</li>
+      <li>ISA_Elasmotherium</li>
+      <li>ISA_Smilodon</li>
+      <li>ISA_Megaloceros</li>
+      <li>ISA_Dinornis</li>
+      <li>ISA_Purussaurus</li>
     </toggleablePawns>
   </VEF.AnimalBehaviours.GenericToggleableAnimalDef>
 </Defs>
