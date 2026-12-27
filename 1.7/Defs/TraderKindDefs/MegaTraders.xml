@@ -9,63 +9,63 @@
 	<commonality>3</commonality>
     <stockGenerators>
         
-      <li Class="StockGenerator_SingleDef">
-        <thingDef>Silver</thingDef>
-        <countRange>3500~5000</countRange>
-      </li>
+      	<li Class="StockGenerator_SingleDef">
+        	<thingDef>Silver</thingDef>
+        	<countRange>3500~5000</countRange>
+      	</li>
       
-      <li Class="StockGenerator_SingleDef">
-        <thingDef>MedicineHerbal</thingDef>
-        <countRange>15~20</countRange>
-      </li>
+      	<li Class="StockGenerator_SingleDef">
+        	<thingDef>MedicineHerbal</thingDef>
+        	<countRange>35~50</countRange>
+      	</li>
 
-			<li Class="StockGenerator_SingleDef">
-				<thingDef>MedicineIndustrial</thingDef>
-				<countRange>5~10</countRange>
-			</li>
+		<li Class="StockGenerator_SingleDef">
+			<thingDef>MedicineIndustrial</thingDef>
+			<countRange>25~40</countRange>
+		</li>
 
      	<li Class="StockGenerator_SingleDef">
         <thingDef>Pemmican</thingDef>
-        <countRange>50~175</countRange>
-      </li>
+        <countRange>150~275</countRange>
+      	</li>
 
-			<li Class="StockGenerator_SingleDef">
-				<thingDef>Chemfuel</thingDef>
-				<countRange>75~150</countRange>
-			</li>
+		<li Class="StockGenerator_SingleDef">
+			<thingDef>Chemfuel</thingDef>
+			<countRange>75~150</countRange>
+		</li>
 
       <li Class="StockGenerator_SingleDef">
         <thingDef>Hay</thingDef>
-        <countRange>100~250</countRange>
+        <countRange>250~500</countRange>
       </li>
 
       <li Class="StockGenerator_SingleDef">
-        <thingDef>DoedicurusShell</thingDef>
+        <thingDef>ISA_DoedicurusShell</thingDef>
         <countRange>-1~5</countRange>
       </li>
 
       <li Class="StockGenerator_SingleDef">
-        <thingDef>ElasmotheriumHorn</thingDef>
+        <thingDef>ISA_ElasmotheriumHorn</thingDef>
         <countRange>-1~5</countRange>
       </li>
 
       <li Class="StockGenerator_SingleDef">
-        <thingDef>ElasmotheriumWool</thingDef>
+        <thingDef>ISA_ElasmotheriumWool</thingDef>
         <countRange>200~450</countRange>
       </li>
 
       <li Class="StockGenerator_SingleDef">
-        <thingDef>SmilodonFangs</thingDef>
+        <thingDef>ISA_SmilodonFangs</thingDef>
         <countRange>-1~5</countRange>
       </li>
 
       <li Class="StockGenerator_SingleDef">
-        <thingDef>MegalocerosAntlers</thingDef>
+        <thingDef>ISA_MegalocerosAntlers</thingDef>
         <countRange>-1~5</countRange>
       </li>
 
       <li Class="StockGenerator_SingleDef">
-        <thingDef>SivatheriumMilk</thingDef>
+        <thingDef>ISA_FattyMilk</thingDef>
         <countRange>25~50</countRange>
       </li>
 
@@ -75,17 +75,12 @@
       </li>
       
       <li Class="StockGenerator_SingleDef">
-        <thingDef>EggMegalaniaFertilized</thingDef>
+        <thingDef>ISA_EggDinornisFertilized</thingDef>
         <countRange>-1~5</countRange>
       </li>
       
       <li Class="StockGenerator_SingleDef">
-        <thingDef>EggDinornisFertilized</thingDef>
-        <countRange>-1~5</countRange>
-      </li>
-      
-      <li Class="StockGenerator_SingleDef">
-        <thingDef>EggPurussaurusFertilized</thingDef>
+        <thingDef>ISA_EggPurussaurusFertilized</thingDef>
         <countRange>-1~5</countRange>
       </li>
 
