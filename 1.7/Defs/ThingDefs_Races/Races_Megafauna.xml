@@ -197,7 +197,7 @@
 				</dessicatedBodyGraphicData>
 				<butcherBodyPart>
 					<bodyPartGroup>GlyptodonShellGroup</bodyPartGroup>
-					<thing>DoedicurusShell</thing>
+					<thing>ISA_DoedicurusShell</thing>
 				</butcherBodyPart>
 			</li>
 		</lifeStages>
@@ -381,7 +381,7 @@
 				</dessicatedBodyGraphicData>
 				<butcherBodyPart>
 					<bodyPartGroup>HornAttackTool</bodyPartGroup>
-					<thing>ElasmotheriumHorn</thing>
+					<thing>ISA_ElasmotheriumHorn</thing>
 					<allowFemale>true</allowFemale>
 				</butcherBodyPart>
 			</li>
@@ -567,7 +567,7 @@
 				</dessicatedBodyGraphicData>
 				<butcherBodyPart>
 					<bodyPartGroup>FangsAttackTool</bodyPartGroup>
-					<thing>SmilodonFangs</thing>
+					<thing>ISA_SmilodonFangs</thing>
 				</butcherBodyPart>
 			</li>
 		</lifeStages>
@@ -745,7 +745,7 @@
 				</dessicatedBodyGraphicData>
 				<butcherBodyPart>
 					<bodyPartGroup>HornAttackTool</bodyPartGroup>
-					<thing>MegalocerosAntlers</thing>
+					<thing>ISA_MegalocerosAntlers</thing>
 					<allowFemale>false</allowFemale>
 				</butcherBodyPart>
 			</li>
