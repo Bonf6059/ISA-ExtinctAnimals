@@ -1010,7 +1010,6 @@
 			<manhunterOnTameFailChance>0.25</manhunterOnTameFailChance>
 			<manhunterOnDamageChance>1</manhunterOnDamageChance>
 			<leatherDef>Leather_Lizard</leatherDef>
-			<useMeatFrom>Megalania</useMeatFrom>
 			<wildBiomes>
 				<TemperateSwamp>0.1</TemperateSwamp>
 				<TropicalSwamp>0.1</TropicalSwamp>
