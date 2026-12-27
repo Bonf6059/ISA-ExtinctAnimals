@@ -17,6 +17,7 @@
       <MarketValue>16</MarketValue>
     </statBases>
   </ThingDef>
+  
   <ThingDef ParentName="EggFertBase">
     <defName>ISA_EggDodoEggFertilized</defName>
     <label>dodo egg (fert.)</label>
@@ -27,8 +28,6 @@
       <color>(146,102,66)</color>
       <drawSize>(1.2,1.2)</drawSize>
     </graphicData>
-    <socialPropernessMatters>true</socialPropernessMatters>
-    <stackLimit>25</stackLimit>
     <statBases>
       <MarketValue>16</MarketValue>
     </statBases>
@@ -39,29 +38,9 @@
       </li>
     </comps>
   </ThingDef>
+  
   <!--====================  Terror Bird ===========================-->
-  <ThingDef ParentName="EggFertBase">
-    <defName>ISA_EggTerrorBirdFertilized</defName>
-    <label>terror bird egg (fert.)</label>
-    <description>A fertilized terror bird egg. If all goes well, it should hatch into a baby terror bird. It can be eaten raw, but it's much better cooked.</description>
-    <graphicData>
-      <texPath>Things/Item/Resource/AnimalProductRaw/DinosaurEgg</texPath>
-      <graphicClass>Graphic_StackCount</graphicClass>
-      <color>(146,102,66)</color>
-      <drawSize>(1.4,1.4)</drawSize>
-    </graphicData>
-    <socialPropernessMatters>true</socialPropernessMatters>
-    <stackLimit>25</stackLimit>
-    <statBases>
-      <MarketValue>22</MarketValue>
-    </statBases>
-    <comps>
-      <li Class="CompProperties_Hatcher">
-        <hatcherDaystoHatch>4.27</hatcherDaystoHatch>
-        <hatcherPawn>ISA_TerrorBird</hatcherPawn>
-      </li>
-    </comps>
-  </ThingDef>
+  
   <ThingDef ParentName="EggUnfertBase">
     <defName>ISA_EggTerrorBirdUnFertilized</defName>
     <label>terror bird egg (unfert.)</label>
@@ -79,4 +58,25 @@
     </statBases>
   </ThingDef>
   
+  <ThingDef ParentName="EggFertBase">
+    <defName>ISA_EggTerrorBirdFertilized</defName>
+    <label>terror bird egg (fert.)</label>
+    <description>A fertilized terror bird egg. If all goes well, it should hatch into a baby terror bird. It can be eaten raw, but it's much better cooked.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/AnimalProductRaw/DinosaurEgg</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(146,102,66)</color>
+      <drawSize>(1.4,1.4)</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>22</MarketValue>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Hatcher">
+        <hatcherDaystoHatch>4.27</hatcherDaystoHatch>
+        <hatcherPawn>ISA_TerrorBird</hatcherPawn>
+      </li>
+    </comps>
+  </ThingDef>  
+
 </Defs>
