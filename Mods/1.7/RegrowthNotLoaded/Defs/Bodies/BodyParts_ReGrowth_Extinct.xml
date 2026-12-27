@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <BodyPartDef ParentName="ClawBase">
-    <defName>RG_FootClaw</defName>
+    <defName>ISA_FootClaw</defName>
     <label>claw</label>
     <labelShort>claw</labelShort>
     <tags>
@@ -9,7 +9,7 @@
     </tags>
   </BodyPartDef>
   <BodyPartDef>
-    <defName>RG_Spikes</defName>
+    <defName>ISA_Spikes</defName>
     <label>spikes</label>
     <hitPoints>20</hitPoints>
     <frostbiteVulnerability>0</frostbiteVulnerability>
