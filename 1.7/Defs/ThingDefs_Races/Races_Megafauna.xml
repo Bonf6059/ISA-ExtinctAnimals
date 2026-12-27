@@ -138,7 +138,7 @@
 		<lifeStages>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Doedicurus/megafauna_doedicurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Doedicurus/megafauna_doedicurus</texPath>
 					<drawSize>1</drawSize>
 					<color>(177,161,132)</color>
 					<shadowData>
@@ -147,18 +147,18 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Doedicurus/megafauna_doedicurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Doedicurus/megafauna_doedicurus</texPath>
 					<drawSize>1</drawSize>
 					<color>(177,161,132)</color>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Doedicurus/megafauna_Dessicated_Doedicurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Doedicurus/megafauna_Dessicated_Doedicurus</texPath>
 					<drawSize>1</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Doedicurus/megafauna_doedicurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Doedicurus/megafauna_doedicurus</texPath>
 					<drawSize>2</drawSize>
 					<color>(177,161,132)</color>
 					<shadowData>
@@ -167,18 +167,18 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Doedicurus/megafauna_doedicurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Doedicurus/megafauna_doedicurus</texPath>
 					<color>(177,161,132)</color>
 					<drawSize>2</drawSize>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Doedicurus/megafauna_Dessicated_Doedicurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Doedicurus/megafauna_Dessicated_Doedicurus</texPath>
 					<drawSize>2</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Doedicurus/megafauna_doedicurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Doedicurus/megafauna_doedicurus</texPath>
 					<drawSize>3</drawSize>
 					<color>(177,161,132)</color>
 					<shadowData>
@@ -187,12 +187,12 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Doedicurus/megafauna_doedicurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Doedicurus/megafauna_doedicurus</texPath>
 					<drawSize>3</drawSize>
 					<color>(177,161,132)</color>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Doedicurus/megafauna_Dessicated_Doedicurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Doedicurus/megafauna_Dessicated_Doedicurus</texPath>
 					<drawSize>3</drawSize>
 				</dessicatedBodyGraphicData>
 				<butcherBodyPart>
@@ -328,7 +328,7 @@
 		<lifeStages>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Elasmotherium/megafauna_elasmotherium</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Elasmotherium/megafauna_elasmotherium</texPath>
 					<drawSize>2.1</drawSize>
 					<shadowData>
 						<volume>(0.4, 0.3, 0.3)</volume>
@@ -336,17 +336,17 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Elasmotherium/megafauna_elasmotherium</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Elasmotherium/megafauna_elasmotherium</texPath>
 					<drawSize>2</drawSize>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Elasmotherium/megafauna_Dessicated_Elasmotherium</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Elasmotherium/megafauna_Dessicated_Elasmotherium</texPath>
 					<drawSize>2</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Elasmotherium/megafauna_elasmotherium</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Elasmotherium/megafauna_elasmotherium</texPath>
 					<drawSize>3.2</drawSize>
 					<shadowData>
 						<volume>(0.6, 0.45, 0.45)</volume>
@@ -354,17 +354,17 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Elasmotherium/megafauna_elasmotherium</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Elasmotherium/megafauna_elasmotherium</texPath>
 					<drawSize>3</drawSize>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Elasmotherium/megafauna_Dessicated_Elasmotherium</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Elasmotherium/megafauna_Dessicated_Elasmotherium</texPath>
 					<drawSize>3</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Elasmotherium/megafauna_elasmotherium</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Elasmotherium/megafauna_elasmotherium</texPath>
 					<drawSize>4.2</drawSize>
 					<shadowData>
 						<volume>(0.8, 0.6, 0.6)</volume>
@@ -372,11 +372,11 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Elasmotherium/megafauna_elasmotherium</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Elasmotherium/megafauna_elasmotherium</texPath>
 					<drawSize>4</drawSize>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Elasmotherium/megafauna_Dessicated_Elasmotherium</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Elasmotherium/megafauna_Dessicated_Elasmotherium</texPath>
 					<drawSize>4</drawSize>
 				</dessicatedBodyGraphicData>
 				<butcherBodyPart>
@@ -514,7 +514,7 @@
 		<lifeStages>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Smilodon/megafauna_smilodon</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Smilodon/megafauna_smilodon</texPath>
 					<drawSize>1</drawSize>
 					<shadowData>
 						<volume>(0.4, 0.3, 0.3)</volume>
@@ -522,17 +522,17 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Smilodon/megafauna_smilodon</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Smilodon/megafauna_smilodon</texPath>
 					<drawSize>1</drawSize>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Smilodon/megafauna_Dessicated_Smilodon</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Smilodon/megafauna_Dessicated_Smilodon</texPath>
 					<drawSize>1</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Smilodon/megafauna_smilodon</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Smilodon/megafauna_smilodon</texPath>
 					<drawSize>2.1</drawSize>
 					<shadowData>
 						<volume>(0.6, 0.45, 0.45)</volume>
@@ -540,17 +540,17 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Smilodon/megafauna_smilodon</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Smilodon/megafauna_smilodon</texPath>
 					<drawSize>2</drawSize>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Smilodon/megafauna_Dessicated_Smilodon</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Smilodon/megafauna_Dessicated_Smilodon</texPath>
 					<drawSize>2</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Smilodon/megafauna_smilodon</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Smilodon/megafauna_smilodon</texPath>
 					<drawSize>3.1</drawSize>
 					<shadowData>
 						<volume>(0.8, 0.6, 0.6)</volume>
@@ -558,11 +558,11 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Smilodon/megafauna_smilodon</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Smilodon/megafauna_smilodon</texPath>
 					<drawSize>3</drawSize>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Smilodon/megafauna_Dessicated_Smilodon</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Smilodon/megafauna_Dessicated_Smilodon</texPath>
 					<drawSize>3</drawSize>
 				</dessicatedBodyGraphicData>
 				<butcherBodyPart>
@@ -692,7 +692,7 @@
 		<lifeStages>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Megaloceros/megafauna_megalocerosMale</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Megaloceros/megafauna_megalocerosMale</texPath>
 					<drawSize>1.2</drawSize>
 					<shadowData>
 						<volume>(0.4, 0.3, 0.3)</volume>
@@ -700,17 +700,17 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Megaloceros/megafauna_megalocerosFemale</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Megaloceros/megafauna_megalocerosFemale</texPath>
 					<drawSize>1.2</drawSize>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Megaloceros/megafauna_Dessicated_Megaloceros</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Megaloceros/megafauna_Dessicated_Megaloceros</texPath>
 					<drawSize>1.2</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Megaloceros/megafauna_megalocerosMale</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Megaloceros/megafauna_megalocerosMale</texPath>
 					<drawSize>2.2</drawSize>
 					<shadowData>
 						<volume>(0.6, 0.45, 0.45)</volume>
@@ -718,17 +718,17 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Megaloceros/megafauna_megalocerosFemale</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Megaloceros/megafauna_megalocerosFemale</texPath>
 					<drawSize>2.2</drawSize>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Megaloceros/megafauna_Dessicated_Megaloceros</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Megaloceros/megafauna_Dessicated_Megaloceros</texPath>
 					<drawSize>2.2</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Megaloceros/megafauna_megalocerosMale</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Megaloceros/megafauna_megalocerosMale</texPath>
 					<drawSize>3.7</drawSize>
 					<shadowData>
 						<volume>(0.8, 0.6, 0.6)</volume>
@@ -736,11 +736,11 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Megaloceros/megafauna_megalocerosFemale</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Megaloceros/megafauna_megalocerosFemale</texPath>
 					<drawSize>3.7</drawSize>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Megaloceros/megafauna_Dessicated_Megaloceros</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Megaloceros/megafauna_Dessicated_Megaloceros</texPath>
 					<drawSize>3.7</drawSize>
 				</dessicatedBodyGraphicData>
 				<butcherBodyPart>
@@ -880,7 +880,7 @@
 		<lifeStages>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Dinornis/megafauna_dinornisMale</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Dinornis/megafauna_dinornisMale</texPath>
 					<drawSize>1.75</drawSize>
 					<shadowData>
 						<volume>(0.4, 0.3, 0.3)</volume>
@@ -888,17 +888,17 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Dinornis/megafauna_dinornisFemale</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Dinornis/megafauna_dinornisFemale</texPath>
 					<drawSize>1.9</drawSize>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Dinornis/megafauna_Dessicated_Dinornis</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Dinornis/megafauna_Dessicated_Dinornis</texPath>
 					<drawSize>1.75</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Dinornis/megafauna_dinornisMale</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Dinornis/megafauna_dinornisMale</texPath>
 					<drawSize>2.75</drawSize>
 					<shadowData>
 						<volume>(0.6, 0.45, 0.45)</volume>
@@ -906,17 +906,17 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Dinornis/megafauna_dinornisFemale</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Dinornis/megafauna_dinornisFemale</texPath>
 					<drawSize>3</drawSize>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Dinornis/megafauna_Dessicated_Dinornis</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Dinornis/megafauna_Dessicated_Dinornis</texPath>
 					<drawSize>2.75</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Dinornis/megafauna_dinornisMale</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Dinornis/megafauna_dinornisMale</texPath>
 					<drawSize>2.9</drawSize>
 					<shadowData>
 						<volume>(0.8, 0.6, 0.6)</volume>
@@ -924,11 +924,11 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Dinornis/megafauna_dinornisFemale</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Dinornis/megafauna_dinornisFemale</texPath>
 					<drawSize>3.9</drawSize>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Dinornis/megafauna_Dessicated_Dinornis</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Dinornis/megafauna_Dessicated_Dinornis</texPath>
 					<drawSize>2.9</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
@@ -1069,7 +1069,7 @@
 		<lifeStages>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Purussaurus/megafauna_purussaurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Purussaurus/megafauna_purussaurus</texPath>
 					<drawSize>3</drawSize>
 					<shadowData>
 						<volume>(0.4, 0.3, 0.3)</volume>
@@ -1077,17 +1077,17 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Purussaurus/megafauna_purussaurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Purussaurus/megafauna_purussaurus</texPath>
 					<drawSize>3</drawSize>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Purussaurus/megafauna_Dessicated_Purussaurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Purussaurus/megafauna_Dessicated_Purussaurus</texPath>
 					<drawSize>3</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Purussaurus/megafauna_purussaurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Purussaurus/megafauna_purussaurus</texPath>
 					<drawSize>4.5</drawSize>
 					<shadowData>
 						<volume>(0.6, 0.45, 0.45)</volume>
@@ -1095,17 +1095,17 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Purussaurus/megafauna_purussaurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Purussaurus/megafauna_purussaurus</texPath>
 					<drawSize>4.5</drawSize>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Purussaurus/megafauna_Dessicated_Purussaurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Purussaurus/megafauna_Dessicated_Purussaurus</texPath>
 					<drawSize>4.5</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Animals/Megafauna/Purussaurus/megafauna_purussaurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Purussaurus/megafauna_purussaurus</texPath>
 					<drawSize>6.5</drawSize>
 					<shadowData>
 						<volume>(0.8, 0.6, 0.6)</volume>
@@ -1113,11 +1113,11 @@
 					</shadowData>
 				</bodyGraphicData>
 				<femaleGraphicData>
-					<texPath>Animals/Megafauna/Purussaurus/megafauna_purussaurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Purussaurus/megafauna_purussaurus</texPath>
 					<drawSize>6.5</drawSize>
 				</femaleGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Animals/Megafauna/Purussaurus/megafauna_Dessicated_Purussaurus</texPath>
+					<texPath>Things/Pawn/Animal/Megafauna/Purussaurus/megafauna_Dessicated_Purussaurus</texPath>
 					<drawSize>6.5</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
