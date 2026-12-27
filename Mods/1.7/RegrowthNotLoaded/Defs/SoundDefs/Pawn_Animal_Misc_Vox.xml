@@ -2,7 +2,7 @@
 <Defs>
   <!--====================  Woolly Stegosaurus ===========================-->
   <SoundDef>
-    <defName>RG_StegoSauropod_Call</defName>
+    <defName>ISA_StegoSauropod_Call</defName>
     <context>MapOnly</context>
     <eventNames />
     <subSounds>
@@ -29,7 +29,7 @@
     </subSounds>
   </SoundDef>
   <SoundDef>
-    <defName>RG_StegoSauropod_Angry</defName>
+    <defName>ISA_StegoSauropod_Angry</defName>
     <context>MapOnly</context>
     <eventNames />
     <maxVoices>2</maxVoices>
@@ -58,7 +58,7 @@
     </subSounds>
   </SoundDef>
   <SoundDef>
-    <defName>RG_StegoSauropod_Wounded</defName>
+    <defName>ISA_StegoSauropod_Wounded</defName>
     <context>MapOnly</context>
     <eventNames />
     <subSounds>
@@ -86,7 +86,7 @@
     </subSounds>
   </SoundDef>
   <SoundDef>
-    <defName>RG_StegoSauropod_Death</defName>
+    <defName>ISA_StegoSauropod_Death</defName>
     <context>MapOnly</context>
     <eventNames />
     <subSounds>
@@ -114,7 +114,7 @@
   </SoundDef>
   <!--====================  Velociraptor ===========================-->
   <SoundDef>
-    <defName>RG_VelocTheropod_Call</defName>
+    <defName>ISA_VelocTheropod_Call</defName>
     <context>MapOnly</context>
     <eventNames />
     <subSounds>
@@ -141,7 +141,7 @@
     </subSounds>
   </SoundDef>
   <SoundDef>
-    <defName>RG_VelocTheropod_Angry</defName>
+    <defName>ISA_VelocTheropod_Angry</defName>
     <context>MapOnly</context>
     <eventNames />
     <maxVoices>2</maxVoices>
@@ -170,7 +170,7 @@
     </subSounds>
   </SoundDef>
   <SoundDef>
-    <defName>RG_VelocTheropod_Wounded</defName>
+    <defName>ISA_VelocTheropod_Wounded</defName>
     <context>MapOnly</context>
     <eventNames />
     <subSounds>
@@ -198,7 +198,7 @@
     </subSounds>
   </SoundDef>
   <SoundDef>
-    <defName>RG_VelocTheropod_Death</defName>
+    <defName>ISA_VelocTheropod_Death</defName>
     <context>MapOnly</context>
     <eventNames />
     <subSounds>
