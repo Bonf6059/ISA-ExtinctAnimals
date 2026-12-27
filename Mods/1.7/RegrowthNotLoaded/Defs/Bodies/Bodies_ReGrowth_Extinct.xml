@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <BodyDef>
-    <defName>RG_TheropodWithClaws</defName>
+    <defName>ISA_TheropodWithClaws</defName>
     <label>theropod</label>
     <corePart>
       <def>Body</def>
@@ -12,7 +12,7 @@
           <def>Tail</def>
           <coverage>0.15</coverage>
           <groups>
-            <li>RG_TailAttackTool</li>
+            <li>ISA_TailAttackTool</li>
           </groups>
         </li>
         <li>
@@ -119,11 +119,11 @@
               </groups>
             </li>
             <li>
-              <def>RG_FootClaw</def>
+              <def>ISA_FootClaw</def>
               <customLabel>left claw</customLabel>
               <coverage>0.2</coverage>
               <groups>
-                <li>RG_FootClawAttackTool</li>
+                <li>ISA_FootClawAttackTool</li>
               </groups>
             </li>
           </parts>
@@ -143,11 +143,11 @@
               </groups>
             </li>
             <li>
-              <def>RG_FootClaw</def>
+              <def>ISA_FootClaw</def>
               <customLabel>right claw</customLabel>
               <coverage>0.2</coverage>
               <groups>
-                <li>RG_FootClawAttackTool</li>
+                <li>ISA_FootClawAttackTool</li>
               </groups>
             </li>
           </parts>
@@ -156,7 +156,7 @@
     </corePart>
   </BodyDef>
   <BodyDef>
-    <defName>RG_SauropodWithTailSpikes</defName>
+    <defName>ISA_SauropodWithTailSpikes</defName>
     <label>sauropod with tail spikes</label>
     <corePart>
       <def>Body</def>
@@ -168,10 +168,10 @@
           <coverage>0.10</coverage>
           <parts>
             <li>
-              <def>RG_Spikes</def>
+              <def>ISA_Spikes</def>
               <coverage>0.20</coverage>
               <groups>
-                <li>RG_TailAttackTool</li>
+                <li>ISA_TailAttackTool</li>
               </groups>
             </li>
           </parts>
