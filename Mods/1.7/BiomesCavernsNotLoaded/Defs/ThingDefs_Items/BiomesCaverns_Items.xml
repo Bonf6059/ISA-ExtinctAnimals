@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="EggFertBase">
+		<defName>ISA_EggGlarralPenguinFertilized</defName>
+		<label>glarral penguin egg (fert.)</label>
+		<description>A fertilized depths penguin egg. If all goes well, it should hatch into a baby depths penguin.</description>
+		<graphicData>
+			<texPath>Things/Item/Resource/AnimalProductRaw/EggRound</texPath>
+			<color>(149,92,90)</color>
+			<drawSize>1</drawSize>
+		</graphicData>
+		<statBases>
+			<MarketValue>30.0</MarketValue>
+			<DeteriorationRate>0</DeteriorationRate>
+		</statBases>
+		<comps>
+			<li Class="CompProperties_Hatcher">
+				<hatcherDaystoHatch>2</hatcherDaystoHatch>
+				<hatcherPawn>ISA_GlarralPenguin</hatcherPawn>
+			</li>
+		</comps>
+		<ingestible>
+			<canAutoSelectAsFoodForCaravan>false</canAutoSelectAsFoodForCaravan>
+			<preferability>DesperateOnly</preferability>
+		</ingestible>
+	</ThingDef>
+  
+	<ThingDef ParentName="EggUnfertBase">
+		<defName>ISA_EggGlarralPenguinUnfertilized</defName>
+		<label>glarral penguin egg (unfert.)</label>
+		<description>An unfertilized glarral penguin egg. It can be eaten raw, but it's much, much better cooked.</description>
+		<graphicData>
+			<texPath>Things/Item/Resource/AnimalProductRaw/EggRound</texPath>
+			<color>(139,82,80)</color>
+			<drawSize>1</drawSize>
+		</graphicData>
+		<statBases>
+			<MarketValue>15.0</MarketValue>
+		</statBases>
+	</ThingDef>
+
+</Defs>
