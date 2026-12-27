@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Defs>
   <VEF.AnimalBehaviours.GenericToggleableAnimalDef>
-    <defName>RG_ToggleableExtinctAnimalsExtended</defName>
+    <defName>ISA_ToggleableExtinctAnimalsExtended</defName>
     <toggleablePawns>
-      <li>RG_WoollyMammoth</li>
-      <li>RG_WoollyRhinoceros</li>
-      <li>RG_WoollyStegosaurus</li>
-      <li>RG_ArcticDrak</li>
-      <li>RG_Megalenhydris</li>
-      <li>RG_Velociraptor</li>
+      <li>ISA_WoollyMammoth</li>
+      <li>ISA_WoollyRhinoceros</li>
+      <li>ISA_WoollyStegosaurus</li>
+      <li>ISA_ArcticDrak</li>
+      <li>ISA_Megalenhydris</li>
+      <li>ISA_Velociraptor</li>
     </toggleablePawns>
   </VEF.AnimalBehaviours.GenericToggleableAnimalDef>
 </Defs>
