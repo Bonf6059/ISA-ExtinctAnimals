@@ -3,47 +3,10 @@
   <Operation Class="PatchOperationSequence">
     <operations>
       <li Class="PatchOperationAdd">
-        <xpath>/Defs/BiomeDef[defName="BorealForest"]/wildAnimals</xpath>
-        <value>
-          <RG_SabertoothTiger>0.04</RG_SabertoothTiger>
-        </value>
-      </li>
-      <li MayRequire="ReGrowth.BOTR.AspenForest" Class="PatchOperationAdd">
-        <xpath>/Defs/BiomeDef[defName="RG_AspenForest"]/wildAnimals</xpath>
-        <value>
-          <RG_SabertoothTiger>0.04</RG_SabertoothTiger>
-        </value>
-      </li>
-      <li Class="PatchOperationAdd">
-        <xpath>/Defs/BiomeDef[defName="Tundra"]/wildAnimals</xpath>
-        <value>
-          <RG_SabertoothTiger>0.02</RG_SabertoothTiger>
-        </value>
-      </li>
-      <li Class="PatchOperationAdd">
-        <xpath>/Defs/BiomeDef[defName="ColdBog"]/wildAnimals</xpath>
-        <value>
-          <RG_SabertoothTiger>0.04</RG_SabertoothTiger>
-        </value>
-      </li>
-      <li Class="PatchOperationAdd">
-        <xpath>/Defs/BiomeDef[defName="IceSheet"]/wildAnimals</xpath>
-        <value>
-          <RG_SabertoothTiger>0.01</RG_SabertoothTiger>
-        </value>
-      </li>
-      <li Class="PatchOperationAdd">
-        <xpath>/Defs/BiomeDef[defName="SeaIce"]/wildAnimals</xpath>
-        <value>
-          <RG_SabertoothTiger>0.01</RG_SabertoothTiger>
-        </value>
-      </li>
-      <li Class="PatchOperationAdd">
         <xpath>/Defs/BiomeDef[defName="TemperateForest"]/wildAnimals</xpath>
         <value>
           <RG_Dodo>0.05</RG_Dodo>
           <RG_TerrorBird>0.3</RG_TerrorBird>
-          <RG_SabertoothTiger>0.04</RG_SabertoothTiger>
         </value>
       </li>
       <li Class="PatchOperationAdd">
