@@ -18,7 +18,7 @@
   <!-- Doedicurus Shell -->
   
   <ThingDef ParentName="ResourceBase">
-		<defName>DoedicurusShell</defName>
+		<defName>ISA_DoedicurusShell</defName>
 		<label>doedicurus shell</label>
 		<description>A doedicurus' shell. It's remarkably durable but humans have no use for it. However, some collectors are still willing to pay a lot for one.</description>
 		<graphicData>
@@ -50,7 +50,7 @@
   <!-- Elasmotherium Horn -->
   
 	<ThingDef ParentName="ResourceVerbBase">
-		<defName>ElasmotheriumHorn</defName>
+		<defName>ISA_ElasmotheriumHorn</defName>
 		<label>elasmotherium horn</label>
 		<description>An elasmotherium's horn. Not nearly as deadly in human hands, but can still prove to be a relatively decent weapon.</description>
 		<graphicData>
@@ -101,7 +101,7 @@
     <!-- Elasmotherium Wool -->
   
   <ThingDef ParentName="WoolBase">
-		<defName>ElasmotheriumWool</defName>
+		<defName>ISA_ElasmotheriumWool</defName>
 		<label>elasmotherium wool</label>
 		<description>Wool from an elasmotherium. The most exclusive kind of wool imaginable. It's as great for cold weather as it is beautiful.</description>
 		<graphicData>
@@ -122,7 +122,7 @@
     <!-- Smilodon Fangs -->
   
 	<ThingDef ParentName="ResourceVerbBase">
-		<defName>SmilodonFangs</defName>
+		<defName>ISA_SmilodonFangs</defName>
 		<label>smilodon fangs</label>
 		<description>A dead smilodon's pair of canines. Although a fantastic trophy, they aren't as good of a weapon when used by humans.</description>
 		<graphicData>
@@ -173,7 +173,7 @@
   <!-- Megaloceros Antlers -->
   
 	<ThingDef ParentName="ResourceBase">
-		<defName>MegalocerosAntlers</defName>
+		<defName>ISA_MegalocerosAntlers</defName>
 		<label>megaloceros antlers</label>
 		<description>A dead megaloceros' pair of antlers. Great as a decoration, way too unwieldy to be used as a weapon.</description>
 		<graphicData>
@@ -205,7 +205,7 @@
   <!-- Fatty milk -->
   
 	<ThingDef ParentName="OrganicProductBase">
-		<defName>FattyMilk</defName>
+		<defName>ISA_FattyMilk</defName>
 		<label>fatty milk</label>
 		<description>Very nutritious milk from an animal.</description>
 		<graphicData>
@@ -239,7 +239,7 @@
   <!-- Dinornis Fertilized Egg -->
   
 	<ThingDef ParentName="EggFertBase">
-		<defName>EggDinornisFertilized</defName>
+		<defName>ISA_EggDinornisFertilized</defName>
 		<label>dinornis egg (fert.)</label>
 		<description>Fertilized dinornis egg. If all goes well, it should hatch into a baby dinornis bird. It can be eaten raw, but it's much better cooked.</description>
 		<graphicData>
@@ -260,7 +260,7 @@
   <!-- Purussaurus Fertilized Egg -->
   
 	<ThingDef ParentName="EggFertBase">
-		<defName>EggPurussaurusFertilized</defName>
+		<defName>ISA_EggPurussaurusFertilized</defName>
 		<label>purussaurus egg (fert.)</label>
 		<description>Fertilized purussaurus egg. If all goes well, it should hatch into a baby purussaurus. It can be eaten raw, but it's much better cooked.</description>
 		<graphicData>
