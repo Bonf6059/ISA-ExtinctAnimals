@@ -2,7 +2,7 @@
 <Defs>
   <!--====================  Dinosaurs Hides ===========================-->
   <ThingDef ParentName="LeatherBase">
-    <defName>RG_DinosaursHideThin</defName>
+    <defName>ISA_DinosaursHideThin</defName>
     <label>thin dinosaurs hide</label>
     <description>Lightweight, thin leather from a small theropod or sauropod. Doesn't insulate well.</description>
     <graphicData>
@@ -24,7 +24,7 @@
     </stuffProps>
   </ThingDef>
   <ThingDef ParentName="LeatherBase">
-    <defName>RG_DinosaursHideMedium</defName>
+    <defName>ISA_DinosaursHideMedium</defName>
     <label>medium dinosaurs hide</label>
     <description>Medium theropod or sauropod hide, often from ones with few natural defenses.</description>
     <graphicData>
@@ -46,7 +46,7 @@
     </stuffProps>
   </ThingDef>
   <ThingDef ParentName="LeatherBase">
-    <defName>RG_DinosaursHideHeavy</defName>
+    <defName>ISA_DinosaursHideHeavy</defName>
     <label>heavy dinosaurs hide</label>
     <description>Heavy hide from larger, tougher theropod or sauropod. It's reasonbly good at protection.</description>
     <graphicData>
@@ -70,7 +70,7 @@
   </ThingDef>
   <!--====================  Wool ===========================-->
   <ThingDef ParentName="WoolBase">
-    <defName>RG_WoolRhinoceros</defName>
+    <defName>ISA_WoolRhinoceros</defName>
     <label>woolly rhinoceros wool</label>
     <description>Thick and coarse wool of a woolly rhinoceros. Quite warm.</description>
     <possessionCount>25</possessionCount>
@@ -88,7 +88,7 @@
     </stuffProps>
   </ThingDef>
   <ThingDef ParentName="WoolBase">
-    <defName>RG_WoolStegosaurus</defName>
+    <defName>ISA_WoolStegosaurus</defName>
     <label>woolly stegosaurus wool</label>
     <description>Thick and coarse wool of a woolly stegosaurus. Quite warm.</description>
     <possessionCount>25</possessionCount>
