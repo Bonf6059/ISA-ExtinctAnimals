@@ -4,5 +4,6 @@
     <li>/</li>
     <li>1.7</li>
     <li IfModNotActive="ReGrowth.BOTR.Core">Mods/1.7/RegrowthNotLoaded</li>
+    <li IfModNotActive="BiomesTeam.BiomesCaverns">Mods/1.7/BiomesCavernsNotLoaded</li>
   </v1.7>
 </loadFolders>
