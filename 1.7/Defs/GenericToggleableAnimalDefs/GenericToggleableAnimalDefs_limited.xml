@@ -5,7 +5,6 @@
     <toggleablePawns>
       <li>RG_Dodo</li>
       <li>RG_TerrorBird</li>
-      <li>RG_SabertoothTiger</li>
     </toggleablePawns>
   </VEF.AnimalBehaviours.GenericToggleableAnimalDef>
 </Defs>
