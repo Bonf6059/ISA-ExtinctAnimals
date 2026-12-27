@@ -5,79 +5,79 @@
       <li Class="PatchOperationAdd">
         <xpath>/Defs/BiomeDef[defName="BorealForest"]/wildAnimals</xpath>
         <value>
-          <RG_WoollyMammoth>0.4</RG_WoollyMammoth>
-          <RG_WoollyRhinoceros>0.2</RG_WoollyRhinoceros>
-          <RG_ArcticDrak>0.2</RG_ArcticDrak>
-          <RG_WoollyStegosaurus>0.15</RG_WoollyStegosaurus>
-          <RG_Velociraptor>0.3</RG_Velociraptor>
+          <ISA_WoollyMammoth>0.4</ISA_WoollyMammoth>
+          <ISA_WoollyRhinoceros>0.2</ISA_WoollyRhinoceros>
+          <ISA_ArcticDrak>0.2</ISA_ArcticDrak>
+          <ISA_WoollyStegosaurus>0.15</ISA_WoollyStegosaurus>
+          <ISA_Velociraptor>0.3</ISA_Velociraptor>
         </value>
       </li>
       <li MayRequire="ReGrowth.BOTR.AspenForest" Class="PatchOperationAdd">
         <xpath>/Defs/BiomeDef[defName="RG_AspenForest"]/wildAnimals</xpath>
         <value>
-          <RG_WoollyMammoth>0.4</RG_WoollyMammoth>
-          <RG_WoollyRhinoceros>0.2</RG_WoollyRhinoceros>
-          <RG_ArcticDrak>0.2</RG_ArcticDrak>
-          <RG_WoollyStegosaurus>0.15</RG_WoollyStegosaurus>
-          <RG_Velociraptor>0.3</RG_Velociraptor>
+          <ISA_WoollyMammoth>0.4</ISA_WoollyMammoth>
+          <ISA_WoollyRhinoceros>0.2</ISA_WoollyRhinoceros>
+          <ISA_ArcticDrak>0.2</ISA_ArcticDrak>
+          <ISA_WoollyStegosaurus>0.15</ISA_WoollyStegosaurus>
+          <ISA_Velociraptor>0.3</ISA_Velociraptor>
         </value>
       </li>
       <li Class="PatchOperationAdd">
         <xpath>/Defs/BiomeDef[defName="Tundra"]/wildAnimals</xpath>
         <value>
-          <RG_WoollyMammoth>0.4</RG_WoollyMammoth>
-          <RG_WoollyRhinoceros>0.3</RG_WoollyRhinoceros>
-          <RG_ArcticDrak>0.3</RG_ArcticDrak>
-          <RG_Velociraptor>0.4</RG_Velociraptor>
+          <ISA_WoollyMammoth>0.4</ISA_WoollyMammoth>
+          <ISA_WoollyRhinoceros>0.3</ISA_WoollyRhinoceros>
+          <ISA_ArcticDrak>0.3</ISA_ArcticDrak>
+          <ISA_Velociraptor>0.4</ISA_Velociraptor>
         </value>
       </li>
       <li Class="PatchOperationAdd">
         <xpath>/Defs/BiomeDef[defName="ColdBog"]/wildAnimals</xpath>
         <value>
-          <RG_WoollyMammoth>0.3</RG_WoollyMammoth>
-          <RG_Velociraptor>0.1</RG_Velociraptor>
+          <ISA_WoollyMammoth>0.3</ISA_WoollyMammoth>
+          <ISA_Velociraptor>0.1</ISA_Velociraptor>
         </value>
       </li>
       <li Class="PatchOperationAdd">
         <xpath>/Defs/BiomeDef[defName="IceSheet"]/wildAnimals</xpath>
         <value>
-          <RG_WoollyRhinoceros>0.1</RG_WoollyRhinoceros>
-          <RG_ArcticDrak>0.1</RG_ArcticDrak>
-          <RG_WoollyStegosaurus>0.05</RG_WoollyStegosaurus>
+          <ISA_WoollyRhinoceros>0.1</ISA_WoollyRhinoceros>
+          <ISA_ArcticDrak>0.1</ISA_ArcticDrak>
+          <ISA_WoollyStegosaurus>0.05</ISA_WoollyStegosaurus>
         </value>
       </li>
       <li Class="PatchOperationAdd">
         <xpath>/Defs/BiomeDef[defName="SeaIce"]/wildAnimals</xpath>
         <value>
-          <RG_ArcticDrak>0.1</RG_ArcticDrak>
-          <RG_WoollyStegosaurus>0.05</RG_WoollyStegosaurus>
+          <ISA_ArcticDrak>0.1</ISA_ArcticDrak>
+          <ISA_WoollyStegosaurus>0.05</ISA_WoollyStegosaurus>
         </value>
       </li>
       <li Class="PatchOperationAdd">
         <xpath>/Defs/BiomeDef[defName="TemperateForest"]/wildAnimals</xpath>
         <value>
-          <RG_Megalenhydris>0.5</RG_Megalenhydris>
-          <RG_Velociraptor>0.2</RG_Velociraptor>
+          <ISA_Megalenhydris>0.5</ISA_Megalenhydris>
+          <ISA_Velociraptor>0.2</ISA_Velociraptor>
         </value>
       </li>
       <li MayRequire="ReGrowth.BOTR.Core" Class="PatchOperationAdd">
-        <xpath>/Defs/BiomeDef[defName="RG_TemperateGrassland"]/wildAnimals</xpath>
+        <xpath>/Defs/BiomeDef[defName="ISA_TemperateGrassland"]/wildAnimals</xpath>
         <value>
-          <RG_Megalenhydris>0.2</RG_Megalenhydris>
-          <RG_Velociraptor>0.4</RG_Velociraptor>
+          <ISA_Megalenhydris>0.2</ISA_Megalenhydris>
+          <ISA_Velociraptor>0.4</ISA_Velociraptor>
         </value>
       </li>
       <li Class="PatchOperationAdd">
         <xpath>/Defs/BiomeDef[defName="TemperateSwamp"]/wildAnimals</xpath>
         <value>
-          <RG_Megalenhydris>0.5</RG_Megalenhydris>
-          <RG_Velociraptor>0.1</RG_Velociraptor>
+          <ISA_Megalenhydris>0.5</ISA_Megalenhydris>
+          <ISA_Velociraptor>0.1</ISA_Velociraptor>
         </value>
       </li>
       <li Class="PatchOperationAdd">
         <xpath>/Defs/BiomeDef[defName="TropicalSwamp"]/wildAnimals</xpath>
         <value>
-          <RG_Megalenhydris>0.2</RG_Megalenhydris>
+          <ISA_Megalenhydris>0.2</ISA_Megalenhydris>
         </value>
       </li>
     </operations>
