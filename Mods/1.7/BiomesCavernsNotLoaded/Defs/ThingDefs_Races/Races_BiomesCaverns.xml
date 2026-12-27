@@ -108,7 +108,7 @@
 		<lifeStages>
 			<li>
 				<bodyGraphicData>
-					<texPath>Things/Animal/Molebear/Molebear</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/Molebear/Molebear</texPath>
 					<drawSize>1.4</drawSize>
 					<shadowData>
 						<volume>(0.4, 0.3, 0.3)</volume>
@@ -116,13 +116,13 @@
 					</shadowData>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Things/Animal/Molebear/Dessicated_Molebear_east</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/Molebear/Dessicated_Molebear_east</texPath>
 					<drawSize>1.4</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Things/Animal/Molebear/Molebear</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/Molebear/Molebear</texPath>
 					<drawSize>2</drawSize>
 					<shadowData>
 						<volume>(0.6, 0.45, 0.45)</volume>
@@ -130,13 +130,13 @@
 					</shadowData>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Things/Animal/Molebear/Dessicated_Molebear_east</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/Molebear/Dessicated_Molebear_east</texPath>
 					<drawSize>2</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Things/Animal/Molebear/Molebear</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/Molebear/Molebear</texPath>
 					<drawSize>2.7</drawSize>
 					<shadowData>
 						<volume>(0.8, 0.6, 0.6)</volume>
@@ -144,7 +144,7 @@
 					</shadowData>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Things/Animal/Molebear/Dessicated_Molebear_east</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/Molebear/Dessicated_Molebear_east</texPath>
 					<drawSize>2.7</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
@@ -280,7 +280,7 @@
 		<lifeStages>
 			<li>
 				<bodyGraphicData>
-					<texPath>Things/Animal/Megabat/Megabat</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/Megabat/Megabat</texPath>
 					<!-- <color>(176,150,106)</color> -->
 					<drawSize>1.5</drawSize>
 					<shaderType>CutoutComplex</shaderType>
@@ -290,13 +290,13 @@
 					</shadowData>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Things/Animal/Megabat/Dessicated_batboi</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/Megabat/Dessicated_batboi</texPath>
 					<drawSize>1.0</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Things/Animal/Megabat/Megabat</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/Megabat/Megabat</texPath>
 					<!-- <color>(176,150,106)</color> -->
 					<drawSize>1.8</drawSize>
 					<shaderType>CutoutComplex</shaderType>
@@ -306,13 +306,13 @@
 					</shadowData>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Things/Animal/Megabat/Dessicated_batboi</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/Megabat/Dessicated_batboi</texPath>
 					<drawSize>1.8</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Things/Animal/Megabat/Megabat</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/Megabat/Megabat</texPath>
 					<!-- <color>(176,150,106)</color> -->
 					<drawSize>2.6</drawSize>
 					<shaderType>CutoutComplex</shaderType>
@@ -322,7 +322,7 @@
 					</shadowData>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Things/Animal/Megabat/Dessicated_batboi</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/Megabat/Dessicated_batboi</texPath>
 					<drawSize>2.6</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
@@ -458,18 +458,18 @@
 		<lifeStages>
 			<li>
 				<bodyGraphicData>
-					<texPath>Things/Animal/GlarralPenguin/GlarralPenguin</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/GlarralPenguin/GlarralPenguin</texPath>
 					<drawSize>0.7</drawSize>
 					<shaderType>CutoutComplex</shaderType>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Things/Animal/GlarralPenguin/Dessicated_GlarralPenguin</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/GlarralPenguin/Dessicated_GlarralPenguin</texPath>
 					<drawSize>0.5</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Things/Animal/GlarralPenguin/GlarralPenguin</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/GlarralPenguin/GlarralPenguin</texPath>
 					<drawSize>1.1</drawSize>
 					<shaderType>CutoutComplex</shaderType>
 					<shadowData>
@@ -478,13 +478,13 @@
 					</shadowData>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Things/Animal/GlarralPenguin/Dessicated_GlarralPenguin</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/GlarralPenguin/Dessicated_GlarralPenguin</texPath>
 					<drawSize>0.5</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>Things/Animal/GlarralPenguin/GlarralPenguin</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/GlarralPenguin/GlarralPenguin</texPath>
 					<drawSize>1.5</drawSize>
 					<shaderType>CutoutComplex</shaderType>
 					<shadowData>
@@ -493,51 +493,11 @@
 					</shadowData>
 				</bodyGraphicData>
 				<dessicatedBodyGraphicData>
-					<texPath>Things/Animal/GlarralPenguin/Dessicated_GlarralPenguin</texPath>
+					<texPath>Things/Pawn/Animal/BiomesCaverns/GlarralPenguin/Dessicated_GlarralPenguin</texPath>
 					<drawSize>0.5</drawSize>
 				</dessicatedBodyGraphicData>
 			</li>
 		</lifeStages>
 	</PawnKindDef>
-
-	<!--===============================================-->
-
-	<ThingDef ParentName="EggFertBase">
-		<defName>ISA_EggGlarralPenguinFertilized</defName>
-		<label>glarral penguin egg (fert.)</label>
-		<description>A fertilized depths penguin egg. If all goes well, it should hatch into a baby depths penguin.</description>
-		<graphicData>
-			<texPath>Things/Item/Resource/AnimalProductRaw/EggRound</texPath>
-			<color>(149,92,90)</color>
-			<drawSize>1</drawSize>
-		</graphicData>
-		<statBases>
-			<MarketValue>30.0</MarketValue>
-			<DeteriorationRate>0</DeteriorationRate>
-		</statBases>
-		<comps>
-			<li Class="CompProperties_Hatcher">
-				<hatcherDaystoHatch>2</hatcherDaystoHatch>
-				<hatcherPawn>ISA_GlarralPenguin</hatcherPawn>
-			</li>
-		</comps>
-		<ingestible>
-			<canAutoSelectAsFoodForCaravan>false</canAutoSelectAsFoodForCaravan>
-			<preferability>DesperateOnly</preferability>
-		</ingestible>
-	</ThingDef>
-	<ThingDef ParentName="EggUnfertBase">
-		<defName>ISA_EggGlarralPenguinUnfertilized</defName>
-		<label>glarral penguin egg (unfert.)</label>
-		<description>An unfertilized glarral penguin egg. It can be eaten raw, but it's much, much better cooked.</description>
-		<graphicData>
-			<texPath>Things/Item/Resource/AnimalProductRaw/EggRound</texPath>
-			<color>(139,82,80)</color>
-			<drawSize>1</drawSize>
-		</graphicData>
-		<statBases>
-			<MarketValue>15.0</MarketValue>
-		</statBases>
-	</ThingDef>
 	
 </Defs>
