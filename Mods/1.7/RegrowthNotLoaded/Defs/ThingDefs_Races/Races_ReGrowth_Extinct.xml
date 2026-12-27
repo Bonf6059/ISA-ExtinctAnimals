@@ -2,7 +2,7 @@
 <Defs>
   <!--====================  Woolly Mammoth ===========================-->
   <ThingDef ParentName="AnimalThingBase">
-    <defName>RG_WoollyMammoth</defName>
+    <defName>ISA_WoollyMammoth</defName>
     <label>woolly mammoth</label>
     <devNote>cow-1</devNote>
     <description>A previously extinct species whose closest relative were Asian elephants, their spoils were of a significant boon to the development of early human civilization back on Terra. Particularly their ivory which was used in art, tools and dwellings even after their extinction.\n\nWoolly Mammoths are roughly the size of African elephants and have both an outer and an undercoat of fur which allow them to easily survive arctic winters. Similarly to elephants, their tusks and trunk are used for manipulating objects, fighting, and foraging, although their tusks are considerably longer, thicker and have a significant forward curve.</description>
@@ -113,9 +113,9 @@
     </tradeTags>
   </ThingDef>
   <PawnKindDef ParentName="AnimalKindBase">
-    <defName>RG_WoollyMammoth</defName>
+    <defName>ISA_WoollyMammoth</defName>
     <label>woolly mammoth</label>
-    <race>RG_WoollyMammoth</race>
+    <race>ISA_WoollyMammoth</race>
     <combatPower>280</combatPower>
     <ecoSystemWeight>2.5</ecoSystemWeight>
     <canArriveManhunter>true</canArriveManhunter>
@@ -164,7 +164,7 @@
         </femaleDessicatedBodyGraphicData>
         <butcherBodyPart>
           <bodyPartGroup>TuskAttackTool</bodyPartGroup>
-          <thing>RG_MammothTusk</thing>
+          <thing>ISA_MammothTusk</thing>
           <allowFemale>true</allowFemale>
         </butcherBodyPart>
       </li>
@@ -195,7 +195,7 @@
         </femaleDessicatedBodyGraphicData>
         <butcherBodyPart>
           <bodyPartGroup>TuskAttackTool</bodyPartGroup>
-          <thing>RG_MammothTusk</thing>
+          <thing>ISA_MammothTusk</thing>
           <allowFemale>true</allowFemale>
         </butcherBodyPart>
       </li>
@@ -203,7 +203,7 @@
   </PawnKindDef>
   <!--====================  Woolly Rhino ===========================-->
   <ThingDef ParentName="AnimalThingBase">
-    <defName>RG_WoollyRhinoceros</defName>
+    <defName>ISA_WoollyRhinoceros</defName>
     <label>woolly rhinoceros</label>
     <devNote>cow-1</devNote>
     <description>Thanks to their large size and massive horns, this formerly extinct species had very few predators when they reached adulthood. Their long, thick fur allowed them to comfortably live in arctic regions while subsisting on vegetation.\n\nWoolly Rhinoceroses rely on their long, sharp horn to dig through frozen terrain to feast on underlying roots, however it is also used during the rutting season as the males are incredibly territorial. Caution is advised to not threaten their territory or family, as a full-on charge can overturn a tank much less an armored human.</description>
@@ -305,16 +305,16 @@
     </tradeTags>
     <comps>
       <li Class="CompProperties_Shearable">
-        <woolDef>RG_WoolRhinoceros</woolDef>
+        <woolDef>ISA_WoolRhinoceros</woolDef>
         <shearIntervalDays>15</shearIntervalDays>
         <woolAmount>150</woolAmount>
       </li>
     </comps>
   </ThingDef>
   <PawnKindDef ParentName="AnimalKindBase">
-    <defName>RG_WoollyRhinoceros</defName>
+    <defName>ISA_WoollyRhinoceros</defName>
     <label>woolly rhinoceros</label>
-    <race>RG_WoollyRhinoceros</race>
+    <race>ISA_WoollyRhinoceros</race>
     <combatPower>300</combatPower>
     <canArriveManhunter>true</canArriveManhunter>
     <ecoSystemWeight>2</ecoSystemWeight>
@@ -391,7 +391,7 @@
   </PawnKindDef>
   <!--====================  Woolly Stegosaurus ===========================-->
   <ThingDef ParentName="AnimalThingBase">
-    <defName>RG_WoollyStegosaurus</defName>
+    <defName>ISA_WoollyStegosaurus</defName>
     <label>woolly stegosaurus</label>
     <devNote>dino-1</devNote>
     <description>A variation of the more common “roof lizard”, this creature is a herbivore characterized by their distinctive kite-shaped upright bony scales along the back which help regulate their body temperature and acts as a mating display.\n\nThe Woolly Stegosaurus finds their home in cold biomes, preferring to eat low-lying vegetation due to a short neck and small head. The spines on the end of the tail differ from the regular Stegosaurus, in that they are curved instead of straight. While this does hinder their ability to defend against predators somewhat, they are much better suited to digging into hard soil and flinging it away to exposed nutritious roots.</description>
@@ -455,12 +455,12 @@
         </capacities>
         <power>32</power>
         <cooldownTime>2.2</cooldownTime>
-        <linkedBodyPartsGroup>RG_TailAttackTool</linkedBodyPartsGroup>
+        <linkedBodyPartsGroup>ISA_TailAttackTool</linkedBodyPartsGroup>
         <chanceFactor>1.6</chanceFactor>
       </li>
     </tools>
     <race>
-      <body>RG_SauropodWithTailSpikes</body>
+      <body>ISA_SauropodWithTailSpikes</body>
       <baseBodySize>4.0</baseBodySize>
       <baseHealthScale>4.2</baseHealthScale>
       <baseHungerRate>1.43</baseHungerRate>
@@ -468,7 +468,7 @@
       <trainability>Intermediate</trainability>
       <herdAnimal>true</herdAnimal>
       <lifeExpectancy>85</lifeExpectancy>
-      <leatherDef>RG_DinosaursHideHeavy</leatherDef>
+      <leatherDef>ISA_DinosaursHideHeavy</leatherDef>
       <meatLabel>stegosaurus meat</meatLabel>
       <manhunterOnDamageChance>0.5</manhunterOnDamageChance>
       <herdMigrationAllowed>true</herdMigrationAllowed>
@@ -485,10 +485,10 @@
         <li>
           <def>AnimalAdult</def>
           <minAge>1.5</minAge>
-          <soundCall>RG_StegoSauropod_Call</soundCall>
-          <soundAngry>RG_StegoSauropod_Angry</soundAngry>
-          <soundWounded>RG_StegoSauropod_Wounded</soundWounded>
-          <soundDeath>RG_StegoSauropod_Death</soundDeath>
+          <soundCall>ISA_StegoSauropod_Call</soundCall>
+          <soundAngry>ISA_StegoSauropod_Angry</soundAngry>
+          <soundWounded>ISA_StegoSauropod_Wounded</soundWounded>
+          <soundDeath>ISA_StegoSauropod_Death</soundDeath>
         </li>
       </lifeStageAges>
       <soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
@@ -497,15 +497,15 @@
     </race>
     <comps>
       <li Class="CompProperties_EggLayer">
-        <eggFertilizedDef>RG_EggWoollyStegosaurus</eggFertilizedDef>
-        <eggUnfertilizedDef>RG_EggWoollyStegosaurusUn</eggUnfertilizedDef>
+        <eggFertilizedDef>ISA_EggWoollyStegosaurus</eggFertilizedDef>
+        <eggUnfertilizedDef>ISA_EggWoollyStegosaurusUn</eggUnfertilizedDef>
         <eggFertilizationCountMax>3</eggFertilizationCountMax>
         <eggLayIntervalDays>12</eggLayIntervalDays>
         <eggProgressUnfertilizedMax>0.6</eggProgressUnfertilizedMax>
         <eggCountRange>1~3</eggCountRange>
       </li>
       <li Class="CompProperties_Shearable">
-        <woolDef>RG_WoolStegosaurus</woolDef>
+        <woolDef>ISA_WoolStegosaurus</woolDef>
         <shearIntervalDays>33</shearIntervalDays>
         <woolAmount>125</woolAmount>
       </li>
@@ -517,9 +517,9 @@
     </tradeTags>
   </ThingDef>
   <PawnKindDef ParentName="AnimalKindBase">
-    <defName>RG_WoollyStegosaurus</defName>
+    <defName>ISA_WoollyStegosaurus</defName>
     <label>woolly stegosaurus</label>
-    <race>RG_WoollyStegosaurus</race>
+    <race>ISA_WoollyStegosaurus</race>
     <combatPower>135</combatPower>
     <wildGroupSize>3~5</wildGroupSize>
     <lifeStages>
@@ -571,7 +571,7 @@
 
   <!--====================  Arctic Drak ===========================-->
   <ThingDef ParentName="AnimalThingBase">
-    <defName>RG_ArcticDrak</defName>
+    <defName>ISA_ArcticDrak</defName>
     <label>arctic drak</label>
     <description>An unusual result of trying to bring back extinct animals through messy data, this lizard-bird hybrid very likely never actually existed previously. While not much of a runner, they are however well adapted to arctic environments and can swim long distances in the freezing water in search of prey.\n\nArctic Draks are solitary creatures that prefer to hunt prey that surface at breathing holes, with remarkably efficient fur of hollow hair strands similar to a polar bear. They have long, powerful arms ending in clawed, webbed-fingers, and males additionally sport plumage at the back of the skull to attract mates.</description>
     <statBases>
@@ -593,7 +593,7 @@
         </capacities>
         <power>9</power>
         <cooldownTime>1.2</cooldownTime>
-        <linkedBodyPartsGroup>RG_FootClawAttackTool</linkedBodyPartsGroup>
+        <linkedBodyPartsGroup>ISA_FootClawAttackTool</linkedBodyPartsGroup>
         <chanceFactor>0.25</chanceFactor>
       </li>
       <li>
@@ -604,7 +604,7 @@
         </capacities>
         <power>9</power>
         <cooldownTime>1.2</cooldownTime>
-        <linkedBodyPartsGroup>RG_FootClawAttackTool</linkedBodyPartsGroup>
+        <linkedBodyPartsGroup>ISA_FootClawAttackTool</linkedBodyPartsGroup>
         <chanceFactor>0.25</chanceFactor>
       </li>
       <li>
@@ -624,7 +624,7 @@
         </capacities>
         <power>12</power>
         <cooldownTime>2</cooldownTime>
-        <linkedBodyPartsGroup>RG_TailAttackTool</linkedBodyPartsGroup>
+        <linkedBodyPartsGroup>ISA_TailAttackTool</linkedBodyPartsGroup>
         <chanceFactor>0.3</chanceFactor>
         <surpriseAttack>
           <extraMeleeDamages>
@@ -637,9 +637,9 @@
       </li>
     </tools>
     <race>
-      <body>RG_TheropodWithClaws</body>
+      <body>ISA_TheropodWithClaws</body>
       <predator>true</predator>
-      <leatherDef>RG_DinosaursHideMedium</leatherDef>
+      <leatherDef>ISA_DinosaursHideMedium</leatherDef>
       <baseHungerRate>0.35</baseHungerRate>
       <baseBodySize>2.2</baseBodySize>
       <baseHealthScale>3.8</baseHealthScale>
@@ -673,10 +673,10 @@
         <li>
           <def>AnimalAdult</def>
           <minAge>0.25</minAge>
-          <soundWounded>RG_VelocTheropod_Wounded</soundWounded>
-          <soundDeath>RG_VelocTheropod_Death</soundDeath>
-          <soundCall>RG_VelocTheropod_Call</soundCall>
-          <soundAngry>RG_VelocTheropod_Angry</soundAngry>
+          <soundWounded>ISA_VelocTheropod_Wounded</soundWounded>
+          <soundDeath>ISA_VelocTheropod_Death</soundDeath>
+          <soundCall>ISA_VelocTheropod_Call</soundCall>
+          <soundAngry>ISA_VelocTheropod_Angry</soundAngry>
         </li>
       </lifeStageAges>
       <soundMeleeHitPawn>Pawn_Melee_SmallScratch_HitPawn</soundMeleeHitPawn>
@@ -685,8 +685,8 @@
     </race>
     <comps>
       <li Class="CompProperties_EggLayer">
-        <eggFertilizedDef>RG_EggArticDrakFertilized</eggFertilizedDef>
-        <eggUnfertilizedDef>RG_EggArticDrakUnFertilized</eggUnfertilizedDef>
+        <eggFertilizedDef>ISA_EggArticDrakFertilized</eggFertilizedDef>
+        <eggUnfertilizedDef>ISA_EggArticDrakUnFertilized</eggUnfertilizedDef>
         <eggFertilizationCountMax>3</eggFertilizationCountMax>
         <eggLayIntervalDays>12</eggLayIntervalDays>
         <eggProgressUnfertilizedMax>0.6</eggProgressUnfertilizedMax>
@@ -701,9 +701,9 @@
     </tradeTags>
   </ThingDef>
   <PawnKindDef ParentName="AnimalKindBase">
-    <defName>RG_ArcticDrak</defName>
+    <defName>ISA_ArcticDrak</defName>
     <label>arctic drak</label>
-    <race>RG_ArcticDrak</race>
+    <race>ISA_ArcticDrak</race>
     <combatPower>150</combatPower>
     <lifeStages>
       <li>
@@ -777,7 +777,7 @@
   </PawnKindDef>
   <!--====================  Velociraptor ===========================-->
   <ThingDef ParentName="AnimalThingBase">
-    <defName>RG_Velociraptor</defName>
+    <defName>ISA_Velociraptor</defName>
     <label>velociraptor</label>
     <description>Meaning “swift robber”, these turkey-sized predators are fearless, flightless, feathered little bastards that can hunt creatures up to twice their size by coordinating in packs. Of particular note are their enlarged sickle-shaped claws on each hindfoot with which they kick to slash, pierce and disembowel their prey.\n\nVelociraptors typically prefer to hunt alone so as to not share their quarry, behaving similarly to birds of prey by leaping onto smaller, easier targets and gripping them in their jaws and claws. They have excellent hearing for tracking prey and are very opportunistic, scavenging on carrion during droughts, famines, or general periods of poor health.\n\nBeing based on ancient InGen gen patterns, these specific Velociraptors are female only.</description>
     <statBases>
@@ -797,7 +797,7 @@
         </capacities>
         <power>4</power>
         <cooldownTime>1.5</cooldownTime>
-        <linkedBodyPartsGroup>RG_FootClawAttackTool</linkedBodyPartsGroup>
+        <linkedBodyPartsGroup>ISA_FootClawAttackTool</linkedBodyPartsGroup>
         <chanceFactor>0.3</chanceFactor>
       </li>
       <li>
@@ -808,7 +808,7 @@
         </capacities>
         <power>4</power>
         <cooldownTime>1.5</cooldownTime>
-        <linkedBodyPartsGroup>RG_FootClawAttackTool</linkedBodyPartsGroup>
+        <linkedBodyPartsGroup>ISA_FootClawAttackTool</linkedBodyPartsGroup>
         <chanceFactor>0.3</chanceFactor>
       </li>
       <li>
@@ -833,13 +833,13 @@
       </li>
     </tools>
     <race>
-      <body>RG_TheropodWithClaws</body>
+      <body>ISA_TheropodWithClaws</body>
       <baseBodySize>0.75</baseBodySize>
       <baseHealthScale>1.5</baseHealthScale>
       <baseHungerRate>0.30</baseHungerRate>
       <herdAnimal>true</herdAnimal>
       <predator>true</predator>
-      <leatherDef>RG_DinosaursHideMedium</leatherDef>
+      <leatherDef>ISA_DinosaursHideMedium</leatherDef>
       <maxPreyBodySize>2.5</maxPreyBodySize>
       <foodType>CarnivoreAnimalStrict</foodType>
       <petness>1</petness>
@@ -874,10 +874,10 @@
         <li>
           <def>AnimalAdult</def>
           <minAge>0.25</minAge>
-          <soundWounded>RG_VelocTheropod_Wounded</soundWounded>
-          <soundDeath>RG_VelocTheropod_Death</soundDeath>
-          <soundCall>RG_VelocTheropod_Call</soundCall>
-          <soundAngry>RG_VelocTheropod_Angry</soundAngry>
+          <soundWounded>ISA_VelocTheropod_Wounded</soundWounded>
+          <soundDeath>ISA_VelocTheropod_Death</soundDeath>
+          <soundCall>ISA_VelocTheropod_Call</soundCall>
+          <soundAngry>ISA_VelocTheropod_Angry</soundAngry>
         </li>
       </lifeStageAges>
       <soundMeleeHitPawn>Pawn_Melee_SmallScratch_HitPawn</soundMeleeHitPawn>
@@ -886,8 +886,8 @@
     </race>
     <comps>
       <li Class="CompProperties_EggLayer">
-        <eggFertilizedDef>RG_EggVelociraptorFertilized</eggFertilizedDef>
-        <eggUnfertilizedDef>RG_EggVelociraptorUnFertilized</eggUnfertilizedDef>
+        <eggFertilizedDef>ISA_EggVelociraptorFertilized</eggFertilizedDef>
+        <eggUnfertilizedDef>ISA_EggVelociraptorUnFertilized</eggUnfertilizedDef>
         <eggFertilizationCountMax>3</eggFertilizationCountMax>
         <eggLayIntervalDays>10</eggLayIntervalDays>
         <!--				<eggProgressUnfertilizedMax>0.6</eggProgressUnfertilizedMax>-->
@@ -924,9 +924,9 @@
     </tradeTags>
   </ThingDef>
   <PawnKindDef ParentName="AnimalKindBase">
-    <defName>RG_Velociraptor</defName>
+    <defName>ISA_Velociraptor</defName>
     <label>velociraptor</label>
-    <race>RG_Velociraptor</race>
+    <race>ISA_Velociraptor</race>
     <combatPower>175</combatPower>
     <wildGroupSize>2~4</wildGroupSize>
     <ecoSystemWeight>0.4</ecoSystemWeight>
@@ -970,7 +970,7 @@
   </PawnKindDef>
   <!--====================  Megalenhydris ===========================-->
   <ThingDef ParentName="AnimalThingBase">
-    <defName>RG_Megalenhydris</defName>
+    <defName>ISA_Megalenhydris</defName>
     <label>megalenhydris</label>
     <description>A semi-aquatic mammal, these giant otters have diets consisting mostly of shellfish, crustaceans and various hardy vegetation. If hungry, they may be driven to consuming larger, weakened mammals but typically migrate to more bountiful areas.\n\nMegalenhydris are fantastic swimmers due to both their flexible body and oily, water-repulsive fur. Their long tail ends with a flat fin which is both used for high aquatic mobility but can also be used defensively by effectively slapping predators with it in a whip-like fashion.</description>
     <statBases>
@@ -1082,9 +1082,9 @@
     </tradeTags>
   </ThingDef>
   <PawnKindDef ParentName="AnimalKindBase">
-    <defName>RG_Megalenhydris</defName>
+    <defName>ISA_Megalenhydris</defName>
     <label>megalenhydris</label>
-    <race>RG_Megalenhydris</race>
+    <race>ISA_Megalenhydris</race>
     <combatPower>64</combatPower>
     <ecoSystemWeight>0.45</ecoSystemWeight>
     <wildGroupSize>1~3</wildGroupSize>
