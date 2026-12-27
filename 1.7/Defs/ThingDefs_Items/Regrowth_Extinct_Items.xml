@@ -2,7 +2,7 @@
 <Defs>
   <!--====================  Dodo ===========================-->
   <ThingDef ParentName="EggUnfertBase">
-    <defName>RG_EggDodoEggUnfertilized</defName>
+    <defName>ISA_EggDodoEggUnfertilized</defName>
     <label>dodo egg (unfert.)</label>
     <description>An unfertilized dodo egg. It can be eaten raw, but it's much, much better cooked.</description>
     <graphicData>
@@ -18,7 +18,7 @@
     </statBases>
   </ThingDef>
   <ThingDef ParentName="EggFertBase">
-    <defName>RG_EggDodoEggFertilized</defName>
+    <defName>ISA_EggDodoEggFertilized</defName>
     <label>dodo egg (fert.)</label>
     <description>A fertilized dodo egg. If all goes well, it should hatch into a dodo. It can be eaten raw, but it's much better cooked.</description>
     <graphicData>
@@ -35,13 +35,13 @@
     <comps>
       <li Class="CompProperties_Hatcher">
         <hatcherDaystoHatch>4</hatcherDaystoHatch>
-        <hatcherPawn>RG_Dodo</hatcherPawn>
+        <hatcherPawn>ISA_Dodo</hatcherPawn>
       </li>
     </comps>
   </ThingDef>
   <!--====================  Terror Bird ===========================-->
   <ThingDef ParentName="EggFertBase">
-    <defName>RG_EggTerrorBirdFertilized</defName>
+    <defName>ISA_EggTerrorBirdFertilized</defName>
     <label>terror bird egg (fert.)</label>
     <description>A fertilized terror bird egg. If all goes well, it should hatch into a baby terror bird. It can be eaten raw, but it's much better cooked.</description>
     <graphicData>
@@ -58,12 +58,12 @@
     <comps>
       <li Class="CompProperties_Hatcher">
         <hatcherDaystoHatch>4.27</hatcherDaystoHatch>
-        <hatcherPawn>RG_TerrorBird</hatcherPawn>
+        <hatcherPawn>ISA_TerrorBird</hatcherPawn>
       </li>
     </comps>
   </ThingDef>
   <ThingDef ParentName="EggUnfertBase">
-    <defName>RG_EggTerrorBirdUnFertilized</defName>
+    <defName>ISA_EggTerrorBirdUnFertilized</defName>
     <label>terror bird egg (unfert.)</label>
     <description>An unfertilized terror bird egg. It can be eaten raw, but it's much better cooked.</description>
     <graphicData>
