@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <ThingDef ParentName="ResourceVerbBase">
-    <defName>RG_MammothTusk</defName>
+    <defName>ISA_MammothTusk</defName>
     <label>mammoth tusk</label>
     <description>The tusk of a mammoth. It can be sold to traders for silver.</description>
     <graphicData>
