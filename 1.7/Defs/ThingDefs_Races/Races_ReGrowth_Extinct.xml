@@ -74,9 +74,12 @@
       <useMeatFrom>Cassowary</useMeatFrom>
       <leatherDef>Leather_Bird</leatherDef>
       <herdAnimal>True</herdAnimal>
-      <wildBiomes>
-        <AB_IdyllicMeadows MayRequire="sarg.alphabiomes">0.5</AB_IdyllicMeadows>
-      </wildBiomes>
+			<wildBiomes>
+				<TemperateForest>0.1</TemperateForest>
+				<TropicalRainforest>0.5</TropicalRainforest>
+				<AridShrubland>0.5</AridShrubland>
+				<Grasslands MayRequire="Ludeon.RimWorld.Odyssey">0.2</Grasslands>
+			</wildBiomes>
       <lifeStageAges>
         <li>
           <def>AnimalBabyTiny</def>
@@ -237,6 +240,14 @@
       <manhunterOnDamageChance>1.00</manhunterOnDamageChance>
       <nameOnTameChance>1</nameOnTameChance>
       <nuzzleMtbHours>20</nuzzleMtbHours>
+      <wildBiomes>
+				<TemperateForest>0.3</TemperateForest>
+				<TropicalRainforest>0.4</TropicalRainforest>
+				<AridShrubland>0.4</AridShrubland>
+        <TemperateSwamp>0.1</TemperateSwamp>
+        <TropicalSwamp>0.2</TropicalSwamp>
+				<Grasslands MayRequire="Ludeon.RimWorld.Odyssey">0.4</Grasslands>
+			</wildBiomes>
       <lifeStageAges>
         <li>
           <def>AnimalBaby</def>
