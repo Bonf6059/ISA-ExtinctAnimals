@@ -127,7 +127,7 @@
 	<PawnKindDef ParentName="AnimalKindBase">
 		<defName>ISA_Doedicurus</defName>
 		<label>doedicurus</label>
-		<race>Doedicurus</race>
+		<race>ISA_Doedicurus</race>
 		<combatPower>100</combatPower>
 		<labelPlural>doedicuruses</labelPlural>
 		<canArriveManhunter>false</canArriveManhunter>
@@ -317,7 +317,7 @@
 	<PawnKindDef ParentName="AnimalKindBase">
 		<defName>ISA_Elasmotherium</defName>
 		<label>elasmotherium</label>
-		<race>Elasmotherium</race>
+		<race>ISA_Elasmotherium</race>
 		<combatPower>500</combatPower>
 		<labelPlural>elasmothere</labelPlural>
 		<canArriveManhunter>true</canArriveManhunter>
@@ -504,7 +504,7 @@
 	<PawnKindDef ParentName="AnimalKindBase">
 		<defName>ISA_Smilodon</defName>
 		<label>smilodon</label>
-		<race>Smilodon</race>
+		<race>ISA_Smilodon</race>
 		<combatPower>375</combatPower>
 		<canArriveManhunter>true</canArriveManhunter>
 		<wildGroupSize>
@@ -681,7 +681,7 @@
 	<PawnKindDef ParentName="AnimalKindBase">
 		<defName>ISA_Megaloceros</defName>
 		<label>megaloceros</label>
-		<race>Megaloceros</race>
+		<race>ISA_Megaloceros</race>
 		<combatPower>275</combatPower>
 		<labelPlural>megaloceroses</labelPlural>
 		<canArriveManhunter>true</canArriveManhunter>
@@ -802,7 +802,7 @@
 		<comps>
 			<li Class="CompProperties_EggLayer">
 				<eggUnfertilizedDef>ISA_EggUnfertilized</eggUnfertilizedDef>
-				<eggFertilizedDef>EggDinornisFertilized</eggFertilizedDef>
+				<eggFertilizedDef>ISA_EggDinornisFertilized</eggFertilizedDef>
 				<eggFertilizationCountMax>1</eggFertilizationCountMax>
 				<eggLayIntervalDays>20</eggLayIntervalDays>
 				<eggProgressUnfertilizedMax>0.5</eggProgressUnfertilizedMax>
@@ -869,7 +869,7 @@
 	<PawnKindDef ParentName="AnimalKindBase">
 		<defName>ISA_Dinornis</defName>
 		<label>dinornis</label>
-		<race>Dinornis</race>
+		<race>ISA_Dinornis</race>
 		<combatPower>250</combatPower>
 		<labelPlural>dinornises</labelPlural>
 		<canArriveManhunter>false</canArriveManhunter>
@@ -986,7 +986,7 @@
 		<comps>
 			<li Class="CompProperties_EggLayer">
 				<eggUnfertilizedDef>ISA_EggUnfertilized</eggUnfertilizedDef>
-				<eggFertilizedDef>EggPurussaurusFertilized</eggFertilizedDef>
+				<eggFertilizedDef>ISA_EggPurussaurusFertilized</eggFertilizedDef>
 				<eggFertilizationCountMax>1</eggFertilizationCountMax>
 				<eggLayIntervalDays>35</eggLayIntervalDays>
 				<eggProgressUnfertilizedMax>0.5</eggProgressUnfertilizedMax>
@@ -1058,7 +1058,7 @@
 	<PawnKindDef ParentName="AnimalKindBase">
 		<defName>ISA_Purussaurus</defName>
 		<label>purussaurus</label>
-		<race>Purussaurus</race>
+		<race>ISA_Purussaurus</race>
 		<combatPower>750</combatPower>
 		<labelPlural>purussauruses</labelPlural>
 		<canArriveManhunter>false</canArriveManhunter>
