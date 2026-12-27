@@ -252,7 +252,7 @@
 		<comps>
 			<li Class="CompProperties_Hatcher">
 				<hatcherDaystoHatch>14</hatcherDaystoHatch>
-				<hatcherPawn>Dinornis</hatcherPawn>
+				<hatcherPawn>ISA_Dinornis</hatcherPawn>
 			</li>
 		</comps>
 	</ThingDef>
@@ -273,7 +273,7 @@
 		<comps>
 			<li Class="CompProperties_Hatcher">
 				<hatcherDaystoHatch>25</hatcherDaystoHatch>
-				<hatcherPawn>Purussaurus</hatcherPawn>
+				<hatcherPawn>ISA_Purussaurus</hatcherPawn>
 			</li>
 		</comps>
 	</ThingDef>
