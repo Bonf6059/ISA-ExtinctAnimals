@@ -304,7 +304,7 @@
 		</race>
 		<comps>
 			<li Class="CompProperties_Shearable">
-				<woolDef>ElasmotheriumWool</woolDef>
+				<woolDef>ISA_ElasmotheriumWool</woolDef>
 				<shearIntervalDays>40</shearIntervalDays>
 				<woolAmount>400</woolAmount>
 			</li>
