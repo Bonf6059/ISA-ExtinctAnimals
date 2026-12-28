@@ -6,9 +6,8 @@
         <xpath>/Defs/BiomeDef[defName="BorealForest"]/wildAnimals</xpath>
         <value>
           <ISA_WoollyMammoth>0.4</ISA_WoollyMammoth>
-          <ISA_WoollyRhinoceros>0.2</ISA_WoollyRhinoceros>
           <ISA_ArcticDrak>0.2</ISA_ArcticDrak>
-          <ISA_WoollyStegosaurus>0.15</ISA_WoollyStegosaurus>
+          <ISA_WoollyStegosaurus>0.2</ISA_WoollyStegosaurus>
           <ISA_Velociraptor>0.3</ISA_Velociraptor>
         </value>
       </li>
@@ -16,9 +15,8 @@
         <xpath>/Defs/BiomeDef[defName="RG_AspenForest"]/wildAnimals</xpath>
         <value>
           <ISA_WoollyMammoth>0.4</ISA_WoollyMammoth>
-          <ISA_WoollyRhinoceros>0.2</ISA_WoollyRhinoceros>
           <ISA_ArcticDrak>0.2</ISA_ArcticDrak>
-          <ISA_WoollyStegosaurus>0.15</ISA_WoollyStegosaurus>
+          <ISA_WoollyStegosaurus>0.2</ISA_WoollyStegosaurus>
           <ISA_Velociraptor>0.3</ISA_Velociraptor>
         </value>
       </li>
@@ -26,7 +24,6 @@
         <xpath>/Defs/BiomeDef[defName="Tundra"]/wildAnimals</xpath>
         <value>
           <ISA_WoollyMammoth>0.4</ISA_WoollyMammoth>
-          <ISA_WoollyRhinoceros>0.3</ISA_WoollyRhinoceros>
           <ISA_ArcticDrak>0.3</ISA_ArcticDrak>
           <ISA_Velociraptor>0.4</ISA_Velociraptor>
         </value>
@@ -41,16 +38,15 @@
       <li Class="PatchOperationAdd">
         <xpath>/Defs/BiomeDef[defName="IceSheet"]/wildAnimals</xpath>
         <value>
-          <ISA_WoollyRhinoceros>0.1</ISA_WoollyRhinoceros>
           <ISA_ArcticDrak>0.1</ISA_ArcticDrak>
-          <ISA_WoollyStegosaurus>0.05</ISA_WoollyStegosaurus>
+          <ISA_WoollyStegosaurus>0.1</ISA_WoollyStegosaurus>
         </value>
       </li>
       <li Class="PatchOperationAdd">
         <xpath>/Defs/BiomeDef[defName="SeaIce"]/wildAnimals</xpath>
         <value>
           <ISA_ArcticDrak>0.1</ISA_ArcticDrak>
-          <ISA_WoollyStegosaurus>0.05</ISA_WoollyStegosaurus>
+          <ISA_WoollyStegosaurus>0.1</ISA_WoollyStegosaurus>
         </value>
       </li>
       <li Class="PatchOperationAdd">
