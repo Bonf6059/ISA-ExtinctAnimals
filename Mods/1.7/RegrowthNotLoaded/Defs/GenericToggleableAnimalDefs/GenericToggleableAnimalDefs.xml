@@ -4,7 +4,6 @@
     <defName>ISA_ToggleableExtinctAnimalsExtended</defName>
     <toggleablePawns>
       <li>ISA_WoollyMammoth</li>
-      <li>ISA_WoollyRhinoceros</li>
       <li>ISA_WoollyStegosaurus</li>
       <li>ISA_ArcticDrak</li>
       <li>ISA_Megalenhydris</li>
