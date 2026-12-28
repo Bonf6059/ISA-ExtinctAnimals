@@ -57,6 +57,7 @@
       </li>
     </tools>
     <race>
+      <packAnimal>true</packAnimal>
       <herdAnimal>true</herdAnimal>
       <body>QuadrupedAnimalWithHoovesTusksAndTrunk</body>
       <baseHungerRate>1.705</baseHungerRate>
@@ -256,6 +257,7 @@
       </li>
     </tools>
     <race>
+      <packAnimal>true</packAnimal>
       <body>QuadrupedAnimalWithHoovesAndHorn</body>
       <baseHungerRate>1.1</baseHungerRate>
       <baseBodySize>3.2</baseBodySize>
@@ -637,6 +639,7 @@
       </li>
     </tools>
     <race>
+      <packAnimal>true</packAnimal>
       <body>ISA_TheropodWithClaws</body>
       <predator>true</predator>
       <leatherDef>ISA_DinosaursHideMedium</leatherDef>
