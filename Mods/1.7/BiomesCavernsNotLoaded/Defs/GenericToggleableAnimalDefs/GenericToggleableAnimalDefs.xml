@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+  <VEF.AnimalBehaviours.GenericToggleableAnimalDef>
+    <defName>ISA_ToggleableExtinctAnimalsExtended</defName>
+    <toggleablePawns>
+      <li>ISA_Molebear</li>
+      <li>ISA_Megabat</li>
+      <li>ISA_GlarralPenguin</li>
+    </toggleablePawns>
+  </VEF.AnimalBehaviours.GenericToggleableAnimalDef>
+</Defs>
