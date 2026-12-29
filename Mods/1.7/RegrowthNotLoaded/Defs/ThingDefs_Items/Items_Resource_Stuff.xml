@@ -68,4 +68,24 @@
       </statFactors>
     </stuffProps>
   </ThingDef>
+
+  <ThingDef ParentName="WoolBase">
+    <defName>ISA_WoolStegosaurus</defName>
+    <label>woolly stegosaurus wool</label>
+    <description>Thick and coarse wool of a woolly stegosaurus. Quite warm.</description>
+    <possessionCount>25</possessionCount>
+    <graphicData>
+      <color>(103,118,139)</color>
+    </graphicData>
+    <stuffProps>
+      <color>(103,118,139)</color>
+      <commonality>0.05</commonality>
+    </stuffProps>
+    <statBases>
+      <StuffPower_Armor_Sharp>0.90</StuffPower_Armor_Sharp>
+      <StuffPower_Insulation_Cold>40</StuffPower_Insulation_Cold>
+      <StuffPower_Insulation_Heat>19</StuffPower_Insulation_Heat>
+      <MarketValue>4</MarketValue>
+    </statBases>
+  </ThingDef>
 </Defs>
