@@ -1,9 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>ReGrowth: Extinct Animals (Continued)</name>
-  <packageId>Mlie.ReGrowthExtinctAnimals</packageId>
-  <author>Helixien</author>
-  <url>https://github.com/emipa606/ReGrowthExtinctAnimals</url>
+  <name>[ISA] Extinct Animals</name>
+  <packageId>ISA.ExtinctAnimals</packageId>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
@@ -21,115 +19,6 @@
   <loadBefore>
     <li>ReGrowth.BOTR.Core</li>
   </loadBefore>
-  <description>[img]https://img.litet.net/logos/Info.png[/img]
-Update of Helixiens mod https://steamcommunity.com/sharedfiles/filedetails/?id=2266685892
-with permission.
-
-[b]The release of RimWorld 1.7 added a system where assets like textures and sounds can be cached to improve performance[/b].
-To avoid doubling the size of the mod, it was re-released with only this cache included, you can find the previous version of this mod [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3602926791]here[/url].
-
-[img]https://img.litet.net/logos/Notice.png[/img]
-
-[table]
-    [tr][td][url=https://discord.gg/h5TY6DA][img]https://img.litet.net/logos/Discord.png[/img][/url][/td] [td][url=https://github.com/emipa606/ReGrowthExtinctAnimals][img]https://img.litet.net/logos/Github.png[/img][/url][/td]
-    [/tr]
-    [tr]
-        [td][img]https://img.litet.net/logos/SafeToAdd.png[/img][/td]
-        [td][img]https://img.litet.net/logos/RemoveMayWork.png[/img][/td]
-    [/tr]
-[/table]
-	
-[img]https://img.litet.net/logos/OriginalDescription.png[/img]
-[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013][img]https://img.litet.net/lMvcJSM.png[/img][/url]
-
-[img]https://img.litet.net/QlOIC7F.png[/img]
-
-You can see all changes in the changelog tab!
-
-[b]Current mod version: 2.1b-Scrat-rev7[/b]
-
-[img]https://img.litet.net/NuczGAx.png[/img]
-
-Nothing right now, minor bug fixes will come tho.
-
-[img]https://img.litet.net/GmT36Tn.png[/img]
-
-[h1]What is ReGrowth?[/h1]
-
-ReGrowth is a mod deeply influenced by the philosophy of the Vanilla Expanded Series and the understanding how biomes work, what role they play in your game. Everything added was made to fit or mirror vanilla. From a simple UI texture to a new more complex system,being as performance and vanilla friendly is the main objective we have. 
-
-This module adds 11 new extinct animals to Rimworld, brought back to life with the wonders of genetic engineering. It is quite that simple actually. All of them fit perfectly into vanilla Rimworld and will spawn in their respective biomes, but are rarer than normal vanilla animals! 
-Interesting fact, dinosaur worlds are actually in Rimworlds lore! There is a planet called "Zoutera" that is classified as a Dino-world.
-
-All of these lovely animals have been made as a commission by Erin, who is quite literally the queen of making Rimworld animals. Her work is amazing! Luizi gave some of them a slight touch up for the remastered version.
-
-[b]ReGrowth is designed to be as lightweight as possible, adding the minimum of new code required for its auditions to work.[/b]
-
-[img]https://img.litet.net/T9wzmJ9.png[/img]
-
-[img]https://img.litet.net/tfxEpLJ.png[/img]
-[img]https://img.litet.net/VnvaSbh.png[/img]
-[img]https://img.litet.net/QfgjaQQ.png[/img]
-[img]https://img.litet.net/YJshRXy.png[/img]
-[img]https://img.litet.net/9ap0FtY.png[/img]
-[img]https://img.litet.net/X4zfK54.png[/img]
-[img]https://img.litet.net/X5QJrl0.png[/img]
-[img]https://img.litet.net/O7ogBR5.png[/img]
-[img]https://img.litet.net/pfgkz0x.png[/img]
-[img]https://img.litet.net/wGF67CI.png[/img]
-[img]https://img.litet.net/T1KvDi5.png[/img]
-
-[img]https://img.litet.net/dbZsJhL.png[/img]
-
-These are all the mods we currently support from our end:
-
-[list]
-	[*]ReGrowth: Aspen
-[/list]
-
-[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2255432128][img]https://img.litet.net/f7DvwXh.png[/img][/url]
-
-[img]https://img.litet.net/zJ5TvrA.png[/img]
-
-[b]Q: Can this mod be added to an existing save?[/b]
-A: Yes it can, but be aware some content like new terrain might require a new save to fully work.
-
-[b]Q: Can this mod be removed from a save?[/b]
-A: It depends. Technically it can be, but I will not provide support if you do.
-
-[b]Q: Can all of them be tamed?[/b]
-A: Yes, of course!
-
-[b]Q: Can I disable some of the animals?[/b]
-A: Yes, you find a section called "Animal Toggles" in the mod settings. There you can disable any animal you want.
-
-[b]Q: Can I use this and "Megafauna"?[/b]
-A: Yes, both mods work alongside each other just fine.
-
-[img]https://img.litet.net/L1YzL79.png[/img]
-
-[list]
-	[*]Graphics are made by Erin and Luis.
-	[*]Preview images are created by Oskar Potocki.
-	[*]XML and patches are done by me.
-	[*]C# Code done by Taranchuk. Thanks to erdelf for his help with the weather overlays.
-	[*]Woolly Stego is based on the amazing concept art from Shaun Keenan.
-	[*]Sounds are made by Dendroid.
-[/list]
-
-Rimworld is owned by Tynan Sylvester and he wants you to finally buy his book!  
-
-[url=https://creativecommons.org/licenses/by-nc-nd/4.0/] CC BY-NC-ND 4.0[/url]
-
-[img]https://img.litet.net/logos/ReportingIssues.png[/img]
-[list]
-[*] See if the error persists if you just have this mod and its requirements active.
-[*] If not, try adding your other mods until it happens again.
-[*] Always post your log using the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404]Log Uploader[/url]
-[*] For best support, please use the Discord-channel for error-reporting.
-[*] Do not report errors by making a discussion-thread, I get no notification of that.
-[*] If you have the solution for a problem, please post it to the GitHub repository.
-[*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
-[/list]  | biomes, vanilla friendly</description>
+  <!--<description></description>-->
   <modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
 </ModMetaData>
